@@ -23,7 +23,7 @@ Flutter · Dart · Firebase (Authentication, Cloud Firestore) · Moyasar payment
 
 ## Team
 
-- Najd Alghanem
+- Najd Alghanem ([@engelnajd](https://github.com/engelnajd))
 - Lina Almarouti
 - Aldanah Al-thenyan
 - Sarah Aljbreen
